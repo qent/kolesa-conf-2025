@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation
+        android:name="androidx.test.runner.AndroidJUnitRunner"
+        android:targetPackage="kz.kolesa"
+        android:functionalTest="true"
+        android:handleProfiling="false" />
+</manifest>
